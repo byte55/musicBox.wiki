@@ -14,3 +14,7 @@ Some feature:
 * print lyrics with and without chords
 * auto-scroll function (nice to have: different scroll speed, depending on the position in the text)
 * make lyrics public, so other people can access them
+
+## Solo Suggestion
+* show all pentatonic figures
+* more knowledge needed
